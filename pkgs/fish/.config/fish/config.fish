@@ -33,9 +33,9 @@ alias lgit lazygit
 set -x EDITOR nvim
 
 if test "$TERM" != dumb
-    $HOME/.nix-profile/bin/starship init fish | source
+    starship init fish | source
     # Initialize zoxide
-    $HOME/.nix-profile/bin/zoxide init fish | source
+    zoxide init fish | source
 end
 
 set -l plugin_dir $HOME/.config/fish/
